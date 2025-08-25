@@ -1,0 +1,376 @@
+2025-08-26 00:45:54 | INFO     | modules.session_manager:_init_database:61 - 数据库初始化成功
+2025-08-26 00:45:54 | INFO     | modules.session_manager:_init_database:61 - 数据库初始化成功
+2025-08-26 00:45:54 | WARNING  | modules.session_manager:delete_session:283 - 会话不存在: nonexistent_session_id
+2025-08-26 00:45:54 | INFO     | modules.session_manager:_init_database:61 - 数据库初始化成功
+2025-08-26 00:45:54 | INFO     | modules.session_manager:create_session:109 - 会话创建成功: 00c47b87-3dab-482e-8b31-dd6a704512da
+2025-08-26 00:45:54 | INFO     | modules.logger:log_session_start:69 - 会话开始 - Session ID: 00c47b87-3dab-482e-8b31-dd6a704512da
+2025-08-26 00:45:54 | INFO     | modules.session_manager:delete_session:280 - 会话删除成功: 00c47b87-3dab-482e-8b31-dd6a704512da
+2025-08-26 00:45:54 | INFO     | modules.session_manager:_init_database:61 - 数据库初始化成功
+2025-08-26 00:45:54 | INFO     | modules.session_manager:_init_database:61 - 数据库初始化成功
+2025-08-26 00:45:54 | INFO     | modules.session_manager:create_session:109 - 会话创建成功: 1123e238-10fc-4c37-b496-4940ce292467
+2025-08-26 00:45:54 | INFO     | modules.logger:log_session_start:69 - 会话开始 - Session ID: 1123e238-10fc-4c37-b496-4940ce292467
+2025-08-26 00:45:54 | INFO     | modules.session_manager:create_session:109 - 会话创建成功: f012fbab-ea7b-4d8c-89bf-baafc38fd682
+2025-08-26 00:45:54 | INFO     | modules.logger:log_session_start:69 - 会话开始 - Session ID: f012fbab-ea7b-4d8c-89bf-baafc38fd682
+2025-08-26 00:45:54 | INFO     | modules.session_manager:create_session:109 - 会话创建成功: d6e7da2e-ae29-4d67-86af-a4814c39b17c
+2025-08-26 00:45:54 | INFO     | modules.logger:log_session_start:69 - 会话开始 - Session ID: d6e7da2e-ae29-4d67-86af-a4814c39b17c
+2025-08-26 00:45:54 | INFO     | modules.session_manager:_init_database:61 - 数据库初始化成功
+2025-08-26 00:45:54 | INFO     | modules.session_manager:create_session:109 - 会话创建成功: 439e10b5-823d-42e6-998b-1ee32e7f6b79
+2025-08-26 00:45:54 | INFO     | modules.logger:log_session_start:69 - 会话开始 - Session ID: 439e10b5-823d-42e6-998b-1ee32e7f6b79
+2025-08-26 00:45:54 | ERROR    | modules.session_manager:mark_session_failed:218 - 会话标记为失败: 439e10b5-823d-42e6-998b-1ee32e7f6b79, 错误: 数据处理失败
+2025-08-26 00:45:54 | ERROR    | modules.logger:log_error:85 - 错误发生 - 数据处理失败
+2025-08-26 00:45:54 | INFO     | modules.session_manager:_init_database:61 - 数据库初始化成功
+2025-08-26 00:45:54 | INFO     | modules.session_manager:create_session:109 - 会话创建成功: 71e9cae2-b4b2-45d1-84fc-82fac2724fbc
+2025-08-26 00:45:54 | INFO     | modules.logger:log_session_start:69 - 会话开始 - Session ID: 71e9cae2-b4b2-45d1-84fc-82fac2724fbc
+2025-08-26 00:45:54 | INFO     | modules.session_manager:_init_database:61 - 数据库初始化成功
+2025-08-26 00:45:54 | INFO     | modules.session_manager:create_session:109 - 会话创建成功: 36b9dfff-27a5-43b3-bfaf-900400109815
+2025-08-26 00:45:54 | INFO     | modules.logger:log_session_start:69 - 会话开始 - Session ID: 36b9dfff-27a5-43b3-bfaf-900400109815
+2025-08-26 00:45:55 | INFO     | modules.session_manager:update_final_results:194 - 最终结果更新成功: 36b9dfff-27a5-43b3-bfaf-900400109815
+2025-08-26 00:45:55 | INFO     | modules.logger:log_session_end:73 - 会话结束 - Session ID: 36b9dfff-27a5-43b3-bfaf-900400109815
+2025-08-26 00:45:55 | INFO     | modules.session_manager:_init_database:61 - 数据库初始化成功
+2025-08-26 00:45:55 | INFO     | modules.session_manager:create_session:109 - 会话创建成功: be9bc749-1b45-4c57-a47e-5dcc09757414
+2025-08-26 00:45:55 | INFO     | modules.logger:log_session_start:69 - 会话开始 - Session ID: be9bc749-1b45-4c57-a47e-5dcc09757414
+2025-08-26 00:45:55 | INFO     | modules.session_manager:update_intermediate_results:171 - 中间结果更新成功: be9bc749-1b45-4c57-a47e-5dcc09757414
+2025-08-26 00:48:23 | INFO     | modules.config_manager:load_config:125 - 配置加载成功: config/config.json
+2025-08-26 00:48:23 | INFO     | modules.config_manager:start_file_watcher:180 - 配置文件监控已启动
+2025-08-26 00:48:23 | INFO     | modules.config_manager:load_config:125 - 配置加载成功: /tmp/tmp6hdq2356/test_config.json
+2025-08-26 00:48:23 | INFO     | modules.config_manager:start_file_watcher:180 - 配置文件监控已启动
+2025-08-26 00:48:23 | INFO     | modules.config_manager:stop_file_watcher:189 - 配置文件监控已停止
+2025-08-26 00:48:23 | INFO     | modules.config_manager:load_config:125 - 配置加载成功: /tmp/tmpq54gmdm1/test_config.json
+2025-08-26 00:48:23 | INFO     | modules.config_manager:start_file_watcher:180 - 配置文件监控已启动
+2025-08-26 00:48:23 | INFO     | modules.config_manager:validate_config:223 - 配置验证通过
+2025-08-26 00:48:23 | INFO     | modules.config_manager:stop_file_watcher:189 - 配置文件监控已停止
+2025-08-26 00:48:23 | INFO     | modules.config_manager:load_config:125 - 配置加载成功: /tmp/tmp9g0mk4ae/test_config.json
+2025-08-26 00:48:23 | INFO     | modules.config_manager:start_file_watcher:180 - 配置文件监控已启动
+2025-08-26 00:48:23 | INFO     | modules.config_manager:stop_file_watcher:189 - 配置文件监控已停止
+2025-08-26 00:48:23 | INFO     | modules.config_manager:load_config:125 - 配置加载成功: /tmp/tmpgpwtobc9/test_config.json
+2025-08-26 00:48:23 | INFO     | modules.config_manager:start_file_watcher:180 - 配置文件监控已启动
+2025-08-26 00:48:23 | INFO     | modules.config_manager:stop_file_watcher:189 - 配置文件监控已停止
+2025-08-26 00:48:23 | INFO     | modules.config_manager:load_config:125 - 配置加载成功: /tmp/tmpfac6i5zo/test_config.json
+2025-08-26 00:48:23 | INFO     | modules.config_manager:start_file_watcher:180 - 配置文件监控已启动
+2025-08-26 00:48:23 | INFO     | modules.config_manager:stop_file_watcher:189 - 配置文件监控已停止
+2025-08-26 00:48:23 | INFO     | modules.config_manager:load_config:125 - 配置加载成功: /tmp/tmpwtxb5u8r/test_config.json
+2025-08-26 00:48:23 | INFO     | modules.config_manager:start_file_watcher:180 - 配置文件监控已启动
+2025-08-26 00:48:23 | INFO     | modules.config_manager:stop_file_watcher:189 - 配置文件监控已停止
+2025-08-26 00:48:23 | INFO     | modules.config_manager:load_config:125 - 配置加载成功: /tmp/tmpzp0szarp/test_config.json
+2025-08-26 00:48:23 | INFO     | modules.config_manager:start_file_watcher:180 - 配置文件监控已启动
+2025-08-26 00:48:23 | INFO     | modules.config_manager:stop_file_watcher:189 - 配置文件监控已停止
+2025-08-26 00:48:23 | INFO     | modules.config_manager:load_config:125 - 配置加载成功: /tmp/tmptfrvld9z/test_config.json
+2025-08-26 00:48:23 | INFO     | modules.config_manager:start_file_watcher:180 - 配置文件监控已启动
+2025-08-26 00:48:23 | INFO     | modules.config_manager:reload_config:139 - 检测到配置文件变化，重新加载配置
+2025-08-26 00:48:23 | INFO     | modules.config_manager:reload_config:139 - 检测到配置文件变化，重新加载配置
+2025-08-26 00:48:23 | INFO     | modules.config_manager:load_config:125 - 配置加载成功: /tmp/tmptfrvld9z/test_config.json
+2025-08-26 00:48:23 | INFO     | modules.config_manager:stop_file_watcher:189 - 配置文件监控已停止
+2025-08-26 00:51:48 | INFO     | modules.config_manager:load_config:125 - 配置加载成功: config/config.json
+2025-08-26 00:51:48 | INFO     | modules.config_manager:start_file_watcher:180 - 配置文件监控已启动
+2025-08-26 00:51:48 | INFO     | modules.data_loader:load_file:53 - 文件加载成功: /tmp/tmpyxhpbzj1/test_raw_data.csv, 形状: (5, 5)
+2025-08-26 00:51:48 | INFO     | modules.data_loader:load_file:53 - 文件加载成功: /tmp/tmp2slrkdzd/test_raw_data.csv, 形状: (5, 5)
+2025-08-26 00:51:48 | INFO     | modules.data_loader:load_file:53 - 文件加载成功: /tmp/tmp2slrkdzd/test_table_data.csv, 形状: (4, 7)
+2025-08-26 00:51:48 | INFO     | modules.data_loader:validate_raw_data:123 - 数据验证完成，有效: True, 问题数: 0
+2025-08-26 00:51:48 | INFO     | modules.data_loader:validate_table_data:189 - 表格数据验证完成，有效: True, 问题数: 0
+2025-08-26 00:51:48 | INFO     | modules.data_loader:load_and_validate_files:267 - 文件加载和验证完成，整体有效: True
+2025-08-26 00:51:48 | INFO     | modules.data_loader:load_file:53 - 文件加载成功: /tmp/tmp679ncgw3/test_raw_data.csv, 形状: (5, 5)
+2025-08-26 00:51:48 | ERROR    | modules.data_loader:load_file:57 - 文件加载失败: nonexistent_file.csv, 错误: 文件不存在: nonexistent_file.csv
+2025-08-26 00:51:48 | INFO     | modules.data_loader:validate_raw_data:123 - 数据验证完成，有效: True, 问题数: 0
+2025-08-26 00:51:48 | INFO     | modules.data_loader:validate_raw_data:123 - 数据验证完成，有效: False, 问题数: 1
+2025-08-26 00:51:48 | INFO     | modules.data_loader:validate_table_data:189 - 表格数据验证完成，有效: True, 问题数: 0
+2025-08-26 00:51:48 | INFO     | modules.data_loader:validate_table_data:189 - 表格数据验证完成，有效: False, 问题数: 6
+2025-08-26 00:54:51 | INFO     | modules.config_manager:load_config:125 - 配置加载成功: config/config.json
+2025-08-26 00:54:51 | INFO     | modules.config_manager:start_file_watcher:180 - 配置文件监控已启动
+2025-08-26 00:54:51 | INFO     | modules.logger:log_rule_evaluation:81 - 规则评估 - 原始数据质量规则
+2025-08-26 00:54:51 | INFO     | modules.logger:log_rule_evaluation:81 - 规则评估 - 原始数据质量规则
+2025-08-26 00:58:21 | INFO     | modules.config_manager:load_config:125 - 配置加载成功: config/config.json
+2025-08-26 00:58:21 | INFO     | modules.config_manager:start_file_watcher:180 - 配置文件监控已启动
+2025-08-26 00:58:21 | INFO     | modules.logger:log_rule_evaluation:81 - 规则评估 - 统计表格规则
+2025-08-26 00:58:21 | INFO     | modules.logger:log_rule_evaluation:81 - 规则评估 - 统计表格规则
+2025-08-26 00:58:21 | INFO     | modules.logger:log_rule_evaluation:81 - 规则评估 - 统计表格规则
+2025-08-26 00:58:46 | INFO     | modules.config_manager:load_config:125 - 配置加载成功: config/config.json
+2025-08-26 00:58:46 | INFO     | modules.config_manager:start_file_watcher:180 - 配置文件监控已启动
+2025-08-26 00:58:46 | INFO     | modules.logger:log_rule_evaluation:81 - 规则评估 - 统计表格规则
+2025-08-26 00:58:46 | INFO     | modules.logger:log_rule_evaluation:81 - 规则评估 - 统计表格规则
+2025-08-26 00:58:46 | INFO     | modules.logger:log_rule_evaluation:81 - 规则评估 - 统计表格规则
+2025-08-26 01:01:28 | INFO     | modules.config_manager:load_config:125 - 配置加载成功: config/config.json
+2025-08-26 01:01:28 | INFO     | modules.config_manager:start_file_watcher:180 - 配置文件监控已启动
+2025-08-26 01:01:28 | INFO     | modules.llm_summarizer:generate_summary:70 - 开始生成LLM总结，会话ID: test_session_123
+2025-08-26 01:01:28 | INFO     | modules.llm_summarizer:generate_summary:102 - LLM总结生成完成，会话ID: test_session_123
+2025-08-26 01:01:28 | INFO     | modules.llm_summarizer:generate_summary:70 - 开始生成LLM总结，会话ID: test_session_123
+2025-08-26 01:01:28 | ERROR    | modules.llm_summarizer:generate_summary:106 - 生成LLM总结失败: argument of type 'NoneType' is not iterable
+2025-08-26 01:01:28 | INFO     | modules.llm_summarizer:generate_summary:70 - 开始生成LLM总结，会话ID: test_session_123
+2025-08-26 01:01:28 | INFO     | modules.llm_summarizer:generate_summary:102 - LLM总结生成完成，会话ID: test_session_123
+2025-08-26 01:01:28 | INFO     | modules.llm_summarizer:generate_summary:70 - 开始生成LLM总结，会话ID: test_session_123
+2025-08-26 01:01:28 | INFO     | modules.llm_summarizer:generate_summary:102 - LLM总结生成完成，会话ID: test_session_123
+2025-08-26 01:01:28 | INFO     | modules.llm_summarizer:generate_summary:70 - 开始生成LLM总结，会话ID: test_session_123
+2025-08-26 01:01:28 | INFO     | modules.llm_summarizer:generate_summary:102 - LLM总结生成完成，会话ID: test_session_123
+2025-08-26 01:01:52 | INFO     | modules.config_manager:load_config:125 - 配置加载成功: config/config.json
+2025-08-26 01:01:52 | INFO     | modules.config_manager:start_file_watcher:180 - 配置文件监控已启动
+2025-08-26 01:01:52 | INFO     | modules.llm_summarizer:generate_summary:70 - 开始生成LLM总结，会话ID: test_session_123
+2025-08-26 01:01:52 | INFO     | modules.llm_summarizer:generate_summary:102 - LLM总结生成完成，会话ID: test_session_123
+2025-08-26 01:01:52 | INFO     | modules.llm_summarizer:generate_summary:70 - 开始生成LLM总结，会话ID: test_session_123
+2025-08-26 01:01:52 | ERROR    | modules.llm_summarizer:generate_summary:106 - 生成LLM总结失败: argument of type 'NoneType' is not iterable
+2025-08-26 01:01:52 | INFO     | modules.llm_summarizer:generate_summary:70 - 开始生成LLM总结，会话ID: test_session_123
+2025-08-26 01:01:52 | INFO     | modules.llm_summarizer:generate_summary:102 - LLM总结生成完成，会话ID: test_session_123
+2025-08-26 01:01:52 | INFO     | modules.llm_summarizer:generate_summary:70 - 开始生成LLM总结，会话ID: test_session_123
+2025-08-26 01:01:52 | INFO     | modules.llm_summarizer:generate_summary:102 - LLM总结生成完成，会话ID: test_session_123
+2025-08-26 01:01:52 | INFO     | modules.llm_summarizer:generate_summary:70 - 开始生成LLM总结，会话ID: test_session_123
+2025-08-26 01:01:52 | INFO     | modules.llm_summarizer:generate_summary:102 - LLM总结生成完成，会话ID: test_session_123
+2025-08-26 01:02:10 | INFO     | modules.config_manager:load_config:125 - 配置加载成功: config/config.json
+2025-08-26 01:02:10 | INFO     | modules.config_manager:start_file_watcher:180 - 配置文件监控已启动
+2025-08-26 01:02:10 | INFO     | modules.llm_summarizer:generate_summary:70 - 开始生成LLM总结，会话ID: test_session_123
+2025-08-26 01:02:10 | INFO     | modules.llm_summarizer:generate_summary:102 - LLM总结生成完成，会话ID: test_session_123
+2025-08-26 01:02:10 | INFO     | modules.llm_summarizer:generate_summary:70 - 开始生成LLM总结，会话ID: test_session_123
+2025-08-26 01:02:10 | ERROR    | modules.llm_summarizer:generate_summary:106 - 生成LLM总结失败: argument of type 'NoneType' is not iterable
+2025-08-26 01:02:10 | INFO     | modules.llm_summarizer:generate_summary:70 - 开始生成LLM总结，会话ID: test_session_123
+2025-08-26 01:02:10 | INFO     | modules.llm_summarizer:generate_summary:102 - LLM总结生成完成，会话ID: test_session_123
+2025-08-26 01:02:10 | INFO     | modules.llm_summarizer:generate_summary:70 - 开始生成LLM总结，会话ID: test_session_123
+2025-08-26 01:02:10 | INFO     | modules.llm_summarizer:generate_summary:102 - LLM总结生成完成，会话ID: test_session_123
+2025-08-26 01:02:10 | INFO     | modules.llm_summarizer:generate_summary:70 - 开始生成LLM总结，会话ID: test_session_123
+2025-08-26 01:02:10 | INFO     | modules.llm_summarizer:generate_summary:102 - LLM总结生成完成，会话ID: test_session_123
+2025-08-26 01:05:33 | INFO     | modules.session_manager:_init_database:61 - 数据库初始化成功
+2025-08-26 01:05:33 | INFO     | modules.config_manager:load_config:125 - 配置加载成功: config/config.json
+2025-08-26 01:05:33 | INFO     | modules.config_manager:start_file_watcher:180 - 配置文件监控已启动
+2025-08-26 01:05:33 | INFO     | modules.data_loader:load_file:53 - 文件加载成功: data/sample_raw_data.csv, 形状: (10, 5)
+2025-08-26 01:05:33 | INFO     | modules.data_loader:validate_raw_data:123 - 数据验证完成，有效: True, 问题数: 0
+2025-08-26 01:05:33 | INFO     | modules.data_loader:load_file:53 - 文件加载成功: data/sample_table_data.csv, 形状: (4, 7)
+2025-08-26 01:05:33 | INFO     | modules.data_loader:validate_table_data:189 - 表格数据验证完成，有效: True, 问题数: 0
+2025-08-26 01:05:39 | INFO     | modules.session_manager:_init_database:61 - 数据库初始化成功
+2025-08-26 01:05:39 | INFO     | modules.config_manager:load_config:125 - 配置加载成功: config/config.json
+2025-08-26 01:05:39 | INFO     | modules.config_manager:start_file_watcher:180 - 配置文件监控已启动
+2025-08-26 01:05:40 | INFO     | modules.session_manager:create_session:109 - 会话创建成功: bb0d8851-b274-4ca8-8511-47a3e9a411c9
+2025-08-26 01:05:40 | INFO     | modules.logger:log_session_start:69 - 会话开始 - Session ID: bb0d8851-b274-4ca8-8511-47a3e9a411c9
+2025-08-26 01:05:40 | INFO     | modules.data_loader:load_file:53 - 文件加载成功: data/sample_raw_data.csv, 形状: (10, 5)
+2025-08-26 01:05:40 | INFO     | modules.data_loader:load_file:53 - 文件加载成功: data/sample_table_data.csv, 形状: (4, 7)
+2025-08-26 01:05:40 | INFO     | modules.data_loader:validate_raw_data:123 - 数据验证完成，有效: True, 问题数: 0
+2025-08-26 01:05:40 | INFO     | modules.data_loader:validate_table_data:189 - 表格数据验证完成，有效: True, 问题数: 0
+2025-08-26 01:05:40 | INFO     | modules.data_loader:load_and_validate_files:267 - 文件加载和验证完成，整体有效: True
+2025-08-26 01:05:40 | ERROR    | modules.session_manager:update_intermediate_results:173 - 中间结果更新失败: Object of type dtype[int64] is not JSON serializable
+2025-08-26 01:05:40 | ERROR    | modules.session_manager:mark_session_failed:218 - 会话标记为失败: bb0d8851-b274-4ca8-8511-47a3e9a411c9, 错误: Object of type dtype[int64] is not JSON serializable
+2025-08-26 01:05:40 | ERROR    | modules.logger:log_error:85 - 错误发生 - Object of type dtype[int64] is not JSON serializable
+2025-08-26 01:06:07 | INFO     | modules.session_manager:_init_database:61 - 数据库初始化成功
+2025-08-26 01:06:07 | INFO     | modules.config_manager:load_config:125 - 配置加载成功: config/config.json
+2025-08-26 01:06:07 | INFO     | modules.config_manager:start_file_watcher:180 - 配置文件监控已启动
+2025-08-26 01:06:07 | INFO     | modules.session_manager:create_session:109 - 会话创建成功: 9c3d0eda-84b8-45cf-80c6-964b34a647b0
+2025-08-26 01:06:07 | INFO     | modules.logger:log_session_start:69 - 会话开始 - Session ID: 9c3d0eda-84b8-45cf-80c6-964b34a647b0
+2025-08-26 01:06:07 | INFO     | modules.data_loader:load_file:53 - 文件加载成功: data/sample_raw_data.csv, 形状: (10, 5)
+2025-08-26 01:06:07 | INFO     | modules.data_loader:load_file:53 - 文件加载成功: data/sample_table_data.csv, 形状: (4, 7)
+2025-08-26 01:06:07 | INFO     | modules.data_loader:validate_raw_data:123 - 数据验证完成，有效: True, 问题数: 0
+2025-08-26 01:06:07 | INFO     | modules.data_loader:validate_table_data:189 - 表格数据验证完成，有效: True, 问题数: 0
+2025-08-26 01:06:07 | INFO     | modules.data_loader:load_and_validate_files:267 - 文件加载和验证完成，整体有效: True
+2025-08-26 01:06:07 | ERROR    | modules.session_manager:update_intermediate_results:173 - 中间结果更新失败: Object of type dtype[int64] is not JSON serializable
+2025-08-26 01:06:07 | ERROR    | modules.session_manager:mark_session_failed:218 - 会话标记为失败: 9c3d0eda-84b8-45cf-80c6-964b34a647b0, 错误: Object of type dtype[int64] is not JSON serializable
+2025-08-26 01:06:07 | ERROR    | modules.logger:log_error:85 - 错误发生 - Object of type dtype[int64] is not JSON serializable
+2025-08-26 01:06:31 | INFO     | modules.session_manager:_init_database:61 - 数据库初始化成功
+2025-08-26 01:06:31 | INFO     | modules.config_manager:load_config:125 - 配置加载成功: config/config.json
+2025-08-26 01:06:31 | INFO     | modules.config_manager:start_file_watcher:180 - 配置文件监控已启动
+2025-08-26 01:06:31 | INFO     | modules.session_manager:create_session:109 - 会话创建成功: 5ec9816f-073c-41ad-bce4-98bd0c8b3e4a
+2025-08-26 01:06:31 | INFO     | modules.logger:log_session_start:69 - 会话开始 - Session ID: 5ec9816f-073c-41ad-bce4-98bd0c8b3e4a
+2025-08-26 01:06:31 | INFO     | modules.data_loader:load_file:53 - 文件加载成功: data/sample_raw_data.csv, 形状: (10, 5)
+2025-08-26 01:06:31 | INFO     | modules.data_loader:load_file:53 - 文件加载成功: data/sample_table_data.csv, 形状: (4, 7)
+2025-08-26 01:06:31 | INFO     | modules.data_loader:validate_raw_data:123 - 数据验证完成，有效: True, 问题数: 0
+2025-08-26 01:06:31 | INFO     | modules.data_loader:validate_table_data:189 - 表格数据验证完成，有效: True, 问题数: 0
+2025-08-26 01:06:31 | INFO     | modules.data_loader:load_and_validate_files:267 - 文件加载和验证完成，整体有效: True
+2025-08-26 01:06:31 | INFO     | modules.session_manager:update_intermediate_results:171 - 中间结果更新成功: 5ec9816f-073c-41ad-bce4-98bd0c8b3e4a
+2025-08-26 01:06:31 | INFO     | modules.logger:log_rule_evaluation:81 - 规则评估 - 原始数据质量规则
+2025-08-26 01:06:31 | INFO     | modules.logger:log_rule_evaluation:81 - 规则评估 - 统计表格规则
+2025-08-26 01:06:31 | INFO     | modules.llm_summarizer:generate_summary:70 - 开始生成LLM总结，会话ID: 5ec9816f-073c-41ad-bce4-98bd0c8b3e4a
+2025-08-26 01:06:31 | INFO     | modules.llm_summarizer:generate_summary:102 - LLM总结生成完成，会话ID: 5ec9816f-073c-41ad-bce4-98bd0c8b3e4a
+2025-08-26 01:06:31 | ERROR    | modules.session_manager:update_final_results:197 - 最终结果更新失败: Object of type bool_ is not JSON serializable
+2025-08-26 01:06:31 | ERROR    | modules.session_manager:mark_session_failed:218 - 会话标记为失败: 5ec9816f-073c-41ad-bce4-98bd0c8b3e4a, 错误: Object of type bool_ is not JSON serializable
+2025-08-26 01:06:31 | ERROR    | modules.logger:log_error:85 - 错误发生 - Object of type bool_ is not JSON serializable
+2025-08-26 01:06:49 | INFO     | modules.session_manager:_init_database:61 - 数据库初始化成功
+2025-08-26 01:06:50 | INFO     | modules.config_manager:load_config:125 - 配置加载成功: config/config.json
+2025-08-26 01:06:50 | INFO     | modules.config_manager:start_file_watcher:180 - 配置文件监控已启动
+2025-08-26 01:06:50 | INFO     | modules.session_manager:create_session:109 - 会话创建成功: 86b0c493-2b02-426f-bc86-51529b0479ab
+2025-08-26 01:06:50 | INFO     | modules.logger:log_session_start:69 - 会话开始 - Session ID: 86b0c493-2b02-426f-bc86-51529b0479ab
+2025-08-26 01:06:50 | INFO     | modules.data_loader:load_file:53 - 文件加载成功: data/sample_raw_data.csv, 形状: (10, 5)
+2025-08-26 01:06:50 | INFO     | modules.data_loader:load_file:53 - 文件加载成功: data/sample_table_data.csv, 形状: (4, 7)
+2025-08-26 01:06:50 | INFO     | modules.data_loader:validate_raw_data:123 - 数据验证完成，有效: True, 问题数: 0
+2025-08-26 01:06:50 | INFO     | modules.data_loader:validate_table_data:189 - 表格数据验证完成，有效: True, 问题数: 0
+2025-08-26 01:06:50 | INFO     | modules.data_loader:load_and_validate_files:267 - 文件加载和验证完成，整体有效: True
+2025-08-26 01:06:50 | INFO     | modules.session_manager:update_intermediate_results:171 - 中间结果更新成功: 86b0c493-2b02-426f-bc86-51529b0479ab
+2025-08-26 01:06:50 | INFO     | modules.logger:log_rule_evaluation:81 - 规则评估 - 原始数据质量规则
+2025-08-26 01:06:50 | INFO     | modules.logger:log_rule_evaluation:81 - 规则评估 - 统计表格规则
+2025-08-26 01:06:50 | INFO     | modules.llm_summarizer:generate_summary:70 - 开始生成LLM总结，会话ID: 86b0c493-2b02-426f-bc86-51529b0479ab
+2025-08-26 01:06:50 | INFO     | modules.llm_summarizer:generate_summary:102 - LLM总结生成完成，会话ID: 86b0c493-2b02-426f-bc86-51529b0479ab
+2025-08-26 01:06:50 | ERROR    | modules.session_manager:update_final_results:197 - 最终结果更新失败: Object of type bool_ is not JSON serializable
+2025-08-26 01:06:50 | ERROR    | modules.session_manager:mark_session_failed:218 - 会话标记为失败: 86b0c493-2b02-426f-bc86-51529b0479ab, 错误: Object of type bool_ is not JSON serializable
+2025-08-26 01:06:50 | ERROR    | modules.logger:log_error:85 - 错误发生 - Object of type bool_ is not JSON serializable
+2025-08-26 01:07:33 | INFO     | modules.session_manager:_init_database:76 - 数据库初始化成功
+2025-08-26 01:07:33 | INFO     | modules.config_manager:load_config:125 - 配置加载成功: config/config.json
+2025-08-26 01:07:33 | INFO     | modules.config_manager:start_file_watcher:180 - 配置文件监控已启动
+2025-08-26 01:07:33 | INFO     | modules.session_manager:create_session:124 - 会话创建成功: 8bc4b32d-7dcc-4937-b900-2827ad4a4d1e
+2025-08-26 01:07:33 | INFO     | modules.logger:log_session_start:69 - 会话开始 - Session ID: 8bc4b32d-7dcc-4937-b900-2827ad4a4d1e
+2025-08-26 01:07:33 | INFO     | modules.data_loader:load_file:53 - 文件加载成功: data/sample_raw_data.csv, 形状: (10, 5)
+2025-08-26 01:07:33 | INFO     | modules.data_loader:load_file:53 - 文件加载成功: data/sample_table_data.csv, 形状: (4, 7)
+2025-08-26 01:07:33 | INFO     | modules.data_loader:validate_raw_data:123 - 数据验证完成，有效: True, 问题数: 0
+2025-08-26 01:07:33 | INFO     | modules.data_loader:validate_table_data:189 - 表格数据验证完成，有效: True, 问题数: 0
+2025-08-26 01:07:33 | INFO     | modules.data_loader:load_and_validate_files:267 - 文件加载和验证完成，整体有效: True
+2025-08-26 01:07:33 | INFO     | modules.session_manager:update_intermediate_results:186 - 中间结果更新成功: 8bc4b32d-7dcc-4937-b900-2827ad4a4d1e
+2025-08-26 01:07:33 | INFO     | modules.logger:log_rule_evaluation:81 - 规则评估 - 原始数据质量规则
+2025-08-26 01:07:33 | INFO     | modules.logger:log_rule_evaluation:81 - 规则评估 - 统计表格规则
+2025-08-26 01:07:33 | INFO     | modules.llm_summarizer:generate_summary:70 - 开始生成LLM总结，会话ID: 8bc4b32d-7dcc-4937-b900-2827ad4a4d1e
+2025-08-26 01:07:33 | INFO     | modules.llm_summarizer:generate_summary:102 - LLM总结生成完成，会话ID: 8bc4b32d-7dcc-4937-b900-2827ad4a4d1e
+2025-08-26 01:07:33 | INFO     | modules.session_manager:update_final_results:209 - 最终结果更新成功: 8bc4b32d-7dcc-4937-b900-2827ad4a4d1e
+2025-08-26 01:07:33 | INFO     | modules.logger:log_session_end:73 - 会话结束 - Session ID: 8bc4b32d-7dcc-4937-b900-2827ad4a4d1e
+2025-08-26 01:07:40 | INFO     | modules.session_manager:_init_database:76 - 数据库初始化成功
+2025-08-26 01:07:40 | INFO     | modules.config_manager:load_config:125 - 配置加载成功: config/config.json
+2025-08-26 01:07:40 | INFO     | modules.config_manager:start_file_watcher:180 - 配置文件监控已启动
+2025-08-26 01:07:47 | INFO     | modules.config_manager:load_config:125 - 配置加载成功: config/config.json
+2025-08-26 01:07:47 | INFO     | modules.config_manager:start_file_watcher:180 - 配置文件监控已启动
+2025-08-26 01:07:47 | INFO     | modules.session_manager:_init_database:76 - 数据库初始化成功
+2025-08-26 01:07:47 | INFO     | modules.config_manager:load_config:125 - 配置加载成功: /tmp/tmpfscyovi3/test_config.json
+2025-08-26 01:07:47 | INFO     | modules.config_manager:start_file_watcher:180 - 配置文件监控已启动
+2025-08-26 01:07:47 | INFO     | modules.config_manager:stop_file_watcher:189 - 配置文件监控已停止
+2025-08-26 01:07:47 | INFO     | modules.config_manager:load_config:125 - 配置加载成功: /tmp/tmpo3d9aamj/test_config.json
+2025-08-26 01:07:47 | INFO     | modules.config_manager:start_file_watcher:180 - 配置文件监控已启动
+2025-08-26 01:07:47 | INFO     | modules.config_manager:validate_config:223 - 配置验证通过
+2025-08-26 01:07:47 | INFO     | modules.config_manager:stop_file_watcher:189 - 配置文件监控已停止
+2025-08-26 01:07:47 | INFO     | modules.config_manager:load_config:125 - 配置加载成功: /tmp/tmp3ry4fqii/test_config.json
+2025-08-26 01:07:47 | INFO     | modules.config_manager:start_file_watcher:180 - 配置文件监控已启动
+2025-08-26 01:07:47 | INFO     | modules.config_manager:stop_file_watcher:189 - 配置文件监控已停止
+2025-08-26 01:07:47 | INFO     | modules.config_manager:load_config:125 - 配置加载成功: /tmp/tmp5enrqnxy/test_config.json
+2025-08-26 01:07:47 | INFO     | modules.config_manager:start_file_watcher:180 - 配置文件监控已启动
+2025-08-26 01:07:47 | INFO     | modules.config_manager:stop_file_watcher:189 - 配置文件监控已停止
+2025-08-26 01:07:47 | INFO     | modules.config_manager:load_config:125 - 配置加载成功: /tmp/tmpwj_4tjfq/test_config.json
+2025-08-26 01:07:47 | INFO     | modules.config_manager:start_file_watcher:180 - 配置文件监控已启动
+2025-08-26 01:07:47 | INFO     | modules.config_manager:stop_file_watcher:189 - 配置文件监控已停止
+2025-08-26 01:07:47 | INFO     | modules.config_manager:load_config:125 - 配置加载成功: /tmp/tmpgs26jhs1/test_config.json
+2025-08-26 01:07:47 | INFO     | modules.config_manager:start_file_watcher:180 - 配置文件监控已启动
+2025-08-26 01:07:47 | INFO     | modules.config_manager:stop_file_watcher:189 - 配置文件监控已停止
+2025-08-26 01:07:47 | INFO     | modules.config_manager:load_config:125 - 配置加载成功: /tmp/tmpxd1a2yls/test_config.json
+2025-08-26 01:07:47 | INFO     | modules.config_manager:start_file_watcher:180 - 配置文件监控已启动
+2025-08-26 01:07:47 | INFO     | modules.config_manager:stop_file_watcher:189 - 配置文件监控已停止
+2025-08-26 01:07:47 | INFO     | modules.config_manager:load_config:125 - 配置加载成功: /tmp/tmpbathvdzn/test_config.json
+2025-08-26 01:07:47 | INFO     | modules.config_manager:start_file_watcher:180 - 配置文件监控已启动
+2025-08-26 01:07:47 | INFO     | modules.config_manager:reload_config:139 - 检测到配置文件变化，重新加载配置
+2025-08-26 01:07:47 | INFO     | modules.config_manager:reload_config:139 - 检测到配置文件变化，重新加载配置
+2025-08-26 01:07:47 | INFO     | modules.config_manager:reload_config:139 - 检测到配置文件变化，重新加载配置
+2025-08-26 01:07:47 | INFO     | modules.config_manager:stop_file_watcher:189 - 配置文件监控已停止
+2025-08-26 01:07:48 | INFO     | modules.data_loader:load_file:53 - 文件加载成功: /tmp/tmpujlr2xiu/test_raw_data.csv, 形状: (5, 5)
+2025-08-26 01:07:48 | INFO     | modules.data_loader:load_file:53 - 文件加载成功: /tmp/tmp0zegh8oe/test_raw_data.csv, 形状: (5, 5)
+2025-08-26 01:07:48 | INFO     | modules.data_loader:load_file:53 - 文件加载成功: /tmp/tmp0zegh8oe/test_table_data.csv, 形状: (4, 7)
+2025-08-26 01:07:48 | INFO     | modules.data_loader:validate_raw_data:123 - 数据验证完成，有效: True, 问题数: 0
+2025-08-26 01:07:48 | INFO     | modules.data_loader:validate_table_data:189 - 表格数据验证完成，有效: True, 问题数: 0
+2025-08-26 01:07:48 | INFO     | modules.data_loader:load_and_validate_files:267 - 文件加载和验证完成，整体有效: True
+2025-08-26 01:07:48 | INFO     | modules.data_loader:load_file:53 - 文件加载成功: /tmp/tmpnl9add3p/test_raw_data.csv, 形状: (5, 5)
+2025-08-26 01:07:48 | ERROR    | modules.data_loader:load_file:57 - 文件加载失败: nonexistent_file.csv, 错误: 文件不存在: nonexistent_file.csv
+2025-08-26 01:07:48 | INFO     | modules.data_loader:validate_raw_data:123 - 数据验证完成，有效: True, 问题数: 0
+2025-08-26 01:07:48 | INFO     | modules.data_loader:validate_raw_data:123 - 数据验证完成，有效: False, 问题数: 1
+2025-08-26 01:07:48 | INFO     | modules.data_loader:validate_table_data:189 - 表格数据验证完成，有效: True, 问题数: 0
+2025-08-26 01:07:48 | INFO     | modules.data_loader:validate_table_data:189 - 表格数据验证完成，有效: False, 问题数: 6
+2025-08-26 01:07:48 | INFO     | modules.llm_summarizer:generate_summary:70 - 开始生成LLM总结，会话ID: test_session_123
+2025-08-26 01:07:48 | INFO     | modules.llm_summarizer:generate_summary:102 - LLM总结生成完成，会话ID: test_session_123
+2025-08-26 01:07:48 | INFO     | modules.llm_summarizer:generate_summary:70 - 开始生成LLM总结，会话ID: test_session_123
+2025-08-26 01:07:48 | ERROR    | modules.llm_summarizer:generate_summary:106 - 生成LLM总结失败: argument of type 'NoneType' is not iterable
+2025-08-26 01:07:48 | INFO     | modules.llm_summarizer:generate_summary:70 - 开始生成LLM总结，会话ID: test_session_123
+2025-08-26 01:07:48 | INFO     | modules.llm_summarizer:generate_summary:102 - LLM总结生成完成，会话ID: test_session_123
+2025-08-26 01:07:48 | INFO     | modules.llm_summarizer:generate_summary:70 - 开始生成LLM总结，会话ID: test_session_123
+2025-08-26 01:07:48 | INFO     | modules.llm_summarizer:generate_summary:102 - LLM总结生成完成，会话ID: test_session_123
+2025-08-26 01:07:48 | INFO     | modules.llm_summarizer:generate_summary:70 - 开始生成LLM总结，会话ID: test_session_123
+2025-08-26 01:07:48 | INFO     | modules.llm_summarizer:generate_summary:102 - LLM总结生成完成，会话ID: test_session_123
+2025-08-26 01:08:15 | INFO     | modules.config_manager:load_config:125 - 配置加载成功: config/config.json
+2025-08-26 01:08:15 | INFO     | modules.config_manager:start_file_watcher:180 - 配置文件监控已启动
+2025-08-26 01:08:15 | INFO     | modules.config_manager:load_config:125 - 配置加载成功: /tmp/tmpnvxkeylt/test_config.json
+2025-08-26 01:08:15 | INFO     | modules.config_manager:start_file_watcher:180 - 配置文件监控已启动
+2025-08-26 01:08:15 | INFO     | modules.config_manager:stop_file_watcher:189 - 配置文件监控已停止
+2025-08-26 01:08:15 | INFO     | modules.config_manager:reload_config:139 - 检测到配置文件变化，重新加载配置
+2025-08-26 01:08:15 | INFO     | modules.config_manager:stop_file_watcher:189 - 配置文件监控已停止
+2025-08-26 01:50:56 | INFO     | modules.config_manager:load_config:125 - 配置加载成功: config/config.json
+2025-08-26 01:50:56 | INFO     | modules.config_manager:start_file_watcher:180 - 配置文件监控已启动
+2025-08-26 01:50:56 | INFO     | modules.config_manager:load_config:125 - 配置加载成功: /tmp/tmpezqzn42w/test_config.json
+2025-08-26 01:50:56 | INFO     | modules.config_manager:start_file_watcher:180 - 配置文件监控已启动
+2025-08-26 01:50:56 | INFO     | modules.config_manager:stop_file_watcher:189 - 配置文件监控已停止
+2025-08-26 01:50:56 | INFO     | modules.config_manager:reload_config:139 - 检测到配置文件变化，重新加载配置
+2025-08-26 01:50:56 | INFO     | modules.config_manager:load_config:125 - 配置加载成功: /tmp/tmpezqzn42w/test_config.json
+2025-08-26 01:50:56 | INFO     | modules.config_manager:stop_file_watcher:189 - 配置文件监控已停止
+2025-08-26 01:51:02 | INFO     | modules.config_manager:load_config:125 - 配置加载成功: config/config.json
+2025-08-26 01:51:02 | INFO     | modules.config_manager:start_file_watcher:180 - 配置文件监控已启动
+2025-08-26 01:51:03 | INFO     | modules.session_manager:_init_database:76 - 数据库初始化成功
+2025-08-26 01:51:03 | INFO     | modules.config_manager:load_config:125 - 配置加载成功: /tmp/tmpw_p_55yp/test_config.json
+2025-08-26 01:51:03 | INFO     | modules.config_manager:start_file_watcher:180 - 配置文件监控已启动
+2025-08-26 01:51:03 | INFO     | modules.config_manager:stop_file_watcher:189 - 配置文件监控已停止
+2025-08-26 01:51:03 | INFO     | modules.config_manager:load_config:125 - 配置加载成功: /tmp/tmpftpt_3i6/test_config.json
+2025-08-26 01:51:03 | INFO     | modules.config_manager:start_file_watcher:180 - 配置文件监控已启动
+2025-08-26 01:51:03 | INFO     | modules.config_manager:validate_config:223 - 配置验证通过
+2025-08-26 01:51:03 | INFO     | modules.config_manager:stop_file_watcher:189 - 配置文件监控已停止
+2025-08-26 01:51:03 | INFO     | modules.config_manager:load_config:125 - 配置加载成功: /tmp/tmplhh1wfgf/test_config.json
+2025-08-26 01:51:03 | INFO     | modules.config_manager:start_file_watcher:180 - 配置文件监控已启动
+2025-08-26 01:51:03 | INFO     | modules.config_manager:stop_file_watcher:189 - 配置文件监控已停止
+2025-08-26 01:51:03 | INFO     | modules.config_manager:load_config:125 - 配置加载成功: /tmp/tmpdzwmhrb9/test_config.json
+2025-08-26 01:51:03 | INFO     | modules.config_manager:start_file_watcher:180 - 配置文件监控已启动
+2025-08-26 01:51:03 | INFO     | modules.config_manager:stop_file_watcher:189 - 配置文件监控已停止
+2025-08-26 01:51:03 | INFO     | modules.config_manager:load_config:125 - 配置加载成功: /tmp/tmpe_i4skq5/test_config.json
+2025-08-26 01:51:03 | INFO     | modules.config_manager:start_file_watcher:180 - 配置文件监控已启动
+2025-08-26 01:51:03 | INFO     | modules.config_manager:stop_file_watcher:189 - 配置文件监控已停止
+2025-08-26 01:51:03 | INFO     | modules.config_manager:load_config:125 - 配置加载成功: /tmp/tmp9rq7jgl1/test_config.json
+2025-08-26 01:51:03 | INFO     | modules.config_manager:start_file_watcher:180 - 配置文件监控已启动
+2025-08-26 01:51:03 | INFO     | modules.config_manager:stop_file_watcher:189 - 配置文件监控已停止
+2025-08-26 01:51:03 | INFO     | modules.config_manager:load_config:125 - 配置加载成功: /tmp/tmps7ylq2pj/test_config.json
+2025-08-26 01:51:03 | INFO     | modules.config_manager:start_file_watcher:180 - 配置文件监控已启动
+2025-08-26 01:51:03 | INFO     | modules.config_manager:stop_file_watcher:189 - 配置文件监控已停止
+2025-08-26 01:51:03 | INFO     | modules.config_manager:load_config:125 - 配置加载成功: /tmp/tmp29c8r8cy/test_config.json
+2025-08-26 01:51:03 | INFO     | modules.config_manager:start_file_watcher:180 - 配置文件监控已启动
+2025-08-26 01:51:03 | INFO     | modules.config_manager:stop_file_watcher:189 - 配置文件监控已停止
+2025-08-26 01:51:03 | INFO     | modules.config_manager:reload_config:139 - 检测到配置文件变化，重新加载配置
+2025-08-26 01:51:03 | INFO     | modules.config_manager:load_config:125 - 配置加载成功: /tmp/tmp29c8r8cy/test_config.json
+2025-08-26 01:51:03 | INFO     | modules.config_manager:stop_file_watcher:189 - 配置文件监控已停止
+2025-08-26 01:51:03 | INFO     | modules.data_loader:load_file:53 - 文件加载成功: /tmp/tmpsj8cwrzq/test_raw_data.csv, 形状: (5, 5)
+2025-08-26 01:51:03 | INFO     | modules.data_loader:load_file:53 - 文件加载成功: /tmp/tmpe7cnoytr/test_raw_data.csv, 形状: (5, 5)
+2025-08-26 01:51:03 | INFO     | modules.data_loader:load_file:53 - 文件加载成功: /tmp/tmpe7cnoytr/test_table_data.csv, 形状: (4, 7)
+2025-08-26 01:51:03 | INFO     | modules.data_loader:validate_raw_data:123 - 数据验证完成，有效: True, 问题数: 0
+2025-08-26 01:51:03 | INFO     | modules.data_loader:validate_table_data:189 - 表格数据验证完成，有效: True, 问题数: 0
+2025-08-26 01:51:03 | INFO     | modules.data_loader:load_and_validate_files:267 - 文件加载和验证完成，整体有效: True
+2025-08-26 01:51:03 | INFO     | modules.data_loader:load_file:53 - 文件加载成功: /tmp/tmp0fjipbgn/test_raw_data.csv, 形状: (5, 5)
+2025-08-26 01:51:03 | ERROR    | modules.data_loader:load_file:57 - 文件加载失败: nonexistent_file.csv, 错误: 文件不存在: nonexistent_file.csv
+2025-08-26 01:51:03 | INFO     | modules.data_loader:validate_raw_data:123 - 数据验证完成，有效: True, 问题数: 0
+2025-08-26 01:51:03 | INFO     | modules.data_loader:validate_raw_data:123 - 数据验证完成，有效: False, 问题数: 1
+2025-08-26 01:51:03 | INFO     | modules.data_loader:validate_table_data:189 - 表格数据验证完成，有效: True, 问题数: 0
+2025-08-26 01:51:03 | INFO     | modules.data_loader:validate_table_data:189 - 表格数据验证完成，有效: False, 问题数: 6
+2025-08-26 01:51:03 | INFO     | modules.llm_summarizer:generate_summary:70 - 开始生成LLM总结，会话ID: test_session_123
+2025-08-26 01:51:03 | INFO     | modules.llm_summarizer:generate_summary:102 - LLM总结生成完成，会话ID: test_session_123
+2025-08-26 01:51:03 | INFO     | modules.llm_summarizer:generate_summary:70 - 开始生成LLM总结，会话ID: test_session_123
+2025-08-26 01:51:03 | ERROR    | modules.llm_summarizer:generate_summary:106 - 生成LLM总结失败: argument of type 'NoneType' is not iterable
+2025-08-26 01:51:03 | INFO     | modules.llm_summarizer:generate_summary:70 - 开始生成LLM总结，会话ID: test_session_123
+2025-08-26 01:51:03 | INFO     | modules.llm_summarizer:generate_summary:102 - LLM总结生成完成，会话ID: test_session_123
+2025-08-26 01:51:03 | INFO     | modules.llm_summarizer:generate_summary:70 - 开始生成LLM总结，会话ID: test_session_123
+2025-08-26 01:51:03 | INFO     | modules.llm_summarizer:generate_summary:102 - LLM总结生成完成，会话ID: test_session_123
+2025-08-26 01:51:03 | INFO     | modules.llm_summarizer:generate_summary:70 - 开始生成LLM总结，会话ID: test_session_123
+2025-08-26 01:51:03 | INFO     | modules.llm_summarizer:generate_summary:102 - LLM总结生成完成，会话ID: test_session_123
+2025-08-26 01:51:08 | INFO     | modules.session_manager:_init_database:76 - 数据库初始化成功
+2025-08-26 01:51:08 | INFO     | modules.config_manager:load_config:125 - 配置加载成功: config/config.json
+2025-08-26 01:51:08 | INFO     | modules.config_manager:start_file_watcher:180 - 配置文件监控已启动
+2025-08-26 01:51:09 | INFO     | modules.config_manager:validate_config:223 - 配置验证通过
+2025-08-26 01:52:18 | INFO     | modules.session_manager:_init_database:76 - 数据库初始化成功
+2025-08-26 01:52:18 | INFO     | modules.config_manager:load_config:125 - 配置加载成功: config/config.json
+2025-08-26 01:52:18 | INFO     | modules.config_manager:start_file_watcher:180 - 配置文件监控已启动
+2025-08-26 01:52:18 | INFO     | modules.session_manager:create_session:124 - 会话创建成功: 73ae2003-5ef4-4016-b068-0d9cb345ff1d
+2025-08-26 01:52:18 | INFO     | modules.logger:log_session_start:69 - 会话开始 - Session ID: 73ae2003-5ef4-4016-b068-0d9cb345ff1d
+2025-08-26 01:52:18 | INFO     | modules.data_loader:load_file:53 - 文件加载成功: data/sample_raw_data.csv, 形状: (10, 5)
+2025-08-26 01:52:18 | INFO     | modules.data_loader:load_file:53 - 文件加载成功: data/sample_table_data.csv, 形状: (4, 7)
+2025-08-26 01:52:18 | INFO     | modules.data_loader:validate_raw_data:123 - 数据验证完成，有效: True, 问题数: 0
+2025-08-26 01:52:18 | INFO     | modules.data_loader:validate_table_data:189 - 表格数据验证完成，有效: True, 问题数: 0
+2025-08-26 01:52:18 | INFO     | modules.data_loader:load_and_validate_files:267 - 文件加载和验证完成，整体有效: True
+2025-08-26 01:52:18 | INFO     | modules.session_manager:update_intermediate_results:186 - 中间结果更新成功: 73ae2003-5ef4-4016-b068-0d9cb345ff1d
+2025-08-26 01:52:18 | INFO     | modules.logger:log_rule_evaluation:81 - 规则评估 - 原始数据质量规则
+2025-08-26 01:52:18 | INFO     | modules.logger:log_rule_evaluation:81 - 规则评估 - 统计表格规则
+2025-08-26 01:52:18 | INFO     | modules.llm_summarizer:generate_summary:70 - 开始生成LLM总结，会话ID: 73ae2003-5ef4-4016-b068-0d9cb345ff1d
+2025-08-26 01:52:18 | INFO     | modules.llm_summarizer:generate_summary:102 - LLM总结生成完成，会话ID: 73ae2003-5ef4-4016-b068-0d9cb345ff1d
+2025-08-26 01:52:18 | INFO     | modules.session_manager:update_final_results:209 - 最终结果更新成功: 73ae2003-5ef4-4016-b068-0d9cb345ff1d
+2025-08-26 01:52:18 | INFO     | modules.logger:log_session_end:73 - 会话结束 - Session ID: 73ae2003-5ef4-4016-b068-0d9cb345ff1d
+2025-08-26 01:52:18 | ERROR    | modules.session_manager:mark_session_failed:233 - 会话标记为失败: 73ae2003-5ef4-4016-b068-0d9cb345ff1d, 错误: Object of type bool_ is not JSON serializable
+2025-08-26 01:52:18 | ERROR    | modules.logger:log_error:85 - 错误发生 - Object of type bool_ is not JSON serializable
+2025-08-26 01:52:34 | INFO     | modules.session_manager:_init_database:76 - 数据库初始化成功
+2025-08-26 01:52:34 | INFO     | modules.config_manager:load_config:125 - 配置加载成功: config/config.json
+2025-08-26 01:52:34 | INFO     | modules.config_manager:start_file_watcher:180 - 配置文件监控已启动
+2025-08-26 01:52:34 | INFO     | modules.session_manager:create_session:124 - 会话创建成功: be000bd2-b956-4b83-bab8-8f039e2d6e9d
+2025-08-26 01:52:34 | INFO     | modules.logger:log_session_start:69 - 会话开始 - Session ID: be000bd2-b956-4b83-bab8-8f039e2d6e9d
+2025-08-26 01:52:34 | INFO     | modules.data_loader:load_file:53 - 文件加载成功: data/sample_raw_data.csv, 形状: (10, 5)
+2025-08-26 01:52:34 | INFO     | modules.data_loader:load_file:53 - 文件加载成功: data/sample_table_data.csv, 形状: (4, 7)
+2025-08-26 01:52:34 | INFO     | modules.data_loader:validate_raw_data:123 - 数据验证完成，有效: True, 问题数: 0
+2025-08-26 01:52:34 | INFO     | modules.data_loader:validate_table_data:189 - 表格数据验证完成，有效: True, 问题数: 0
+2025-08-26 01:52:34 | INFO     | modules.data_loader:load_and_validate_files:267 - 文件加载和验证完成，整体有效: True
+2025-08-26 01:52:34 | INFO     | modules.session_manager:update_intermediate_results:186 - 中间结果更新成功: be000bd2-b956-4b83-bab8-8f039e2d6e9d
+2025-08-26 01:52:34 | INFO     | modules.logger:log_rule_evaluation:81 - 规则评估 - 原始数据质量规则
+2025-08-26 01:52:34 | INFO     | modules.logger:log_rule_evaluation:81 - 规则评估 - 统计表格规则
+2025-08-26 01:52:34 | INFO     | modules.llm_summarizer:generate_summary:70 - 开始生成LLM总结，会话ID: be000bd2-b956-4b83-bab8-8f039e2d6e9d
+2025-08-26 01:52:34 | INFO     | modules.llm_summarizer:generate_summary:102 - LLM总结生成完成，会话ID: be000bd2-b956-4b83-bab8-8f039e2d6e9d
+2025-08-26 01:52:34 | INFO     | modules.session_manager:update_final_results:209 - 最终结果更新成功: be000bd2-b956-4b83-bab8-8f039e2d6e9d
+2025-08-26 01:52:34 | INFO     | modules.logger:log_session_end:73 - 会话结束 - Session ID: be000bd2-b956-4b83-bab8-8f039e2d6e9d

@@ -1,0 +1,50 @@
+{
+  "data_processing": {
+    "missing_value_threshold": 0.1,
+    "outlier_threshold": 3.0,
+    "data_quality_rules": [
+      {
+        "name": "数据完整性检查",
+        "description": "检查缺失值比例是否超过阈值",
+        "threshold": 0.1,
+        "action": "warn"
+      },
+      {
+        "name": "异常值检查",
+        "description": "检查是否存在异常值",
+        "threshold": 3.0,
+        "action": "warn"
+      }
+    ]
+  },
+  "statistical_analysis": {
+    "cv_threshold": 0.3,
+    "mean_threshold": 100,
+    "table_rules": [
+      {
+        "name": "变异系数检查",
+        "description": "检查变异系数是否超过阈值",
+        "threshold": 0.3,
+        "action": "warn"
+      },
+      {
+        "name": "均值检查",
+        "description": "检查均值是否在合理范围内",
+        "min_threshold": 50,
+        "max_threshold": 200,
+        "action": "warn"
+      }
+    ]
+  },
+  "llm_prompts": {
+    "summary_template": "基于以下数据分析和统计结果，请生成一份综合分析报告：\n\n原始数据分析结果：{raw_data_summary}\n\n统计表格分析结果：{table_summary}\n\n请从数据质量、统计特征、业务洞察等方面进行总结。",
+    "context_background": "这是一个数据分析项目，主要关注数据质量评估和统计特征分析。项目背景包括数据完整性检查、异常值检测、统计指标计算等。"
+  },
+  "output_formats": {
+    "summary_sections": [
+      "数据质量评估",
+      "统计特征分析", 
+      "业务洞察建议"
+    ]
+  }
+} 

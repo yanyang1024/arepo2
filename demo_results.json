@@ -1,0 +1,141 @@
+{
+  "raw_data_summary": "原始数据包含 10 行 5 列数据。 数值列统计：id列均值5.50，标准差3.03, value列均值128.97，标准差41.25。 所有数据质量检查规则均通过，数据质量良好。",
+  "table_summary": "统计表格包含 3 个分类的统计数据。 各分类平均值为 133.09，平均变异系数为 0.119。 所有统计指标检查规则均通过，数据分布合理。",
+  "llm_summary": "基于以下数据分析和统计结果，请生成一份综合分析报告：\n\n原始数据分析结果：数据质量评估通过，统计分布合理。建议基于现有分析结果制定相应的业务策略。\n\n统计表格分析结果：数据规模适中，样本量充足。 数值型变量分布合理，统计特征明显。 各分类变异系数在合理范围内，数据稳定性良好。 各分类均值分布合理，数据集中趋势明显。\n\n请从数据质量、统计特征、业务洞察等方面进行总结。",
+  "raw_data_validation": {
+    "is_valid": true,
+    "issues": [],
+    "statistics": {
+      "rows": 10,
+      "columns": 5,
+      "missing_values": {
+        "id": 0,
+        "name": 0,
+        "value": 0,
+        "date": 0,
+        "category": 0
+      },
+      "missing_ratio": {
+        "id": 0.0,
+        "name": 0.0,
+        "value": 0.0,
+        "date": 0.0,
+        "category": 0.0
+      },
+      "data_types": {
+        "id": "int64",
+        "name": "object",
+        "value": "float64",
+        "date": "object",
+        "category": "object"
+      }
+    }
+  },
+  "table_validation": {
+    "is_valid": true,
+    "issues": [],
+    "statistics": {
+      "rows": 4,
+      "columns": 7,
+      "missing_values": {
+        "category": 0,
+        "count": 0,
+        "mean_value": 0,
+        "std_value": 0,
+        "cv_value": 0,
+        "min_value": 0,
+        "max_value": 0
+      },
+      "data_types": {
+        "category": "object",
+        "count": "int64",
+        "mean_value": "float64",
+        "std_value": "float64",
+        "cv_value": "float64",
+        "min_value": "float64",
+        "max_value": "float64"
+      }
+    }
+  },
+  "raw_data_rules": {
+    "passed_rules": [
+      {
+        "rule_name": "数据完整性检查",
+        "passed": "True",
+        "summary_text": "数据完整性检查通过。缺失值比例为 0.00%，低于阈值 10.00%。",
+        "details": {
+          "missing_ratio": 0.0,
+          "threshold": 0.1,
+          "total_cells": 50,
+          "missing_cells": "0"
+        }
+      },
+      {
+        "rule_name": "异常值检查",
+        "passed": "True",
+        "summary_text": "异常值检查通过。发现 0 个异常值，异常值比例为 0.00%。",
+        "details": {
+          "outlier_counts": {
+            "id": "0",
+            "value": "0"
+          },
+          "total_outliers": "0",
+          "outlier_ratio": 0.0,
+          "threshold": 3.0
+        }
+      }
+    ],
+    "failed_rules": [],
+    "warnings": [],
+    "summary_texts": [
+      "数据完整性检查通过。缺失值比例为 0.00%，低于阈值 10.00%。",
+      "异常值检查通过。发现 0 个异常值，异常值比例为 0.00%。"
+    ]
+  },
+  "table_rules": {
+    "passed_rules": [
+      {
+        "rule_name": "变异系数检查",
+        "passed": true,
+        "summary_text": "变异系数检查通过。发现 0 个类别的变异系数超过阈值 0.3。",
+        "details": {
+          "high_cv_categories": [],
+          "threshold": 0.3,
+          "max_cv": 0.157
+        }
+      },
+      {
+        "rule_name": "均值检查",
+        "passed": true,
+        "summary_text": "均值范围检查通过。发现 0 个类别的均值超出范围 [50.0, 200.0]。",
+        "details": {
+          "out_of_range_categories": [],
+          "high_mean_categories": [],
+          "min_threshold": 50.0,
+          "max_threshold": 200.0,
+          "threshold": null
+        }
+      }
+    ],
+    "failed_rules": [],
+    "warnings": [],
+    "summary_texts": [
+      "变异系数检查通过。发现 0 个类别的变异系数超过阈值 0.3。",
+      "均值范围检查通过。发现 0 个类别的均值超出范围 [50.0, 200.0]。"
+    ]
+  },
+  "llm_result": {
+    "summary": "基于以下数据分析和统计结果，请生成一份综合分析报告：\n\n原始数据分析结果：数据质量评估通过，统计分布合理。建议基于现有分析结果制定相应的业务策略。\n\n统计表格分析结果：数据规模适中，样本量充足。 数值型变量分布合理，统计特征明显。 各分类变异系数在合理范围内，数据稳定性良好。 各分类均值分布合理，数据集中趋势明显。\n\n请从数据质量、统计特征、业务洞察等方面进行总结。",
+    "sections": {
+      "data_quality_assessment": "数据质量评估通过，统计分布合理。建议基于现有分析结果制定相应的业务策略。",
+      "statistical_analysis": "数据规模适中，样本量充足。 数值型变量分布合理，统计特征明显。 各分类变异系数在合理范围内，数据稳定性良好。 各分类均值分布合理，数据集中趋势明显。",
+      "business_insights": "数据分析支持积极的业务决策，各项指标都在合理范围内。 建议基于当前分析结果制定长期业务策略。 可以信赖数据质量进行重要业务决策。"
+    },
+    "quality_level": "good_quality",
+    "metadata": {
+      "session_id": "be000bd2-b956-4b83-bab8-8f039e2d6e9d",
+      "generation_method": "hardcoded",
+      "template_used": "good_quality"
+    }
+  }
+}
